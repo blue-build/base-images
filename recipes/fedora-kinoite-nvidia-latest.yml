@@ -2,7 +2,7 @@
 # yaml-language-server: $schema=https://schema.blue-build.org/recipe-v1.json
 name: base-images/fedora-kinoite-nvidia
 description: Reference implementation and base images for BlueBuild.
-base-image: quay.io/fedora-ostree-desktops/kinoite
+base-image: quay.io/fedora-remix-atomic-desktops-preview/kde
 image-version: 45
 platforms:
   - linux/amd64
@@ -13,5 +13,5 @@ modules:
   - from-file: base/nvidia.yml
   - type: os-release
     properties:
-      PRETTY_NAME: BlueBuild OS for Nvidia - Kinoite (FROM Fedora Kinoite)
+      PRETTY_NAME: BlueBuild OS for Nvidia - Kinoite (FROM Fedora Remix KDE)
   - from-file: base/post-build.yml

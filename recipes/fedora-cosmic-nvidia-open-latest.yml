@@ -1,5 +1,5 @@
 name: base-images/fedora-cosmic-nvidia-open
-base-image: quay.io/fedora-ostree-desktops/cosmic-atomic
+base-image: quay.io/fedora-remix-atomic-desktops-preview/cosmic
 image-version: 45
 description: Reference implementation and base images for BlueBuild.
 platforms:
@@ -10,5 +10,5 @@ modules:
 - from-file: base/nvidia.yml
 - type: os-release
   properties:
-    PRETTY_NAME: BlueBuild OS for Nvidia - COSMIC (FROM Fedora cosmic-atomic)
+    PRETTY_NAME: BlueBuild OS for Nvidia - COSMIC (FROM Fedora Remix COSMIC)
 - from-file: base/post-build.yml
