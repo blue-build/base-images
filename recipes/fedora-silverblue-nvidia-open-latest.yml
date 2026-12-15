@@ -7,6 +7,7 @@ platforms:
 - linux/arm64
 modules:
 - from-file: base/common.yml
+- from-file: base/desktop.yml
 - from-file: base/silverblue.yml
 - from-file: base/nvidia.yml
 - type: os-release
