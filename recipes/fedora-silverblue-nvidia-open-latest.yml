@@ -1,15 +1,16 @@
 name: base-images/fedora-silverblue-nvidia-open
 description: Reference implementation and base images for BlueBuild.
-base-image: quay.io/fedora-ostree-desktops/silverblue
+base-image: quay.io/fedora-remix-atomic-desktops-preview/gnome
 image-version: 45
 platforms:
 - linux/amd64
 - linux/arm64
 modules:
 - from-file: base/common.yml
+- from-file: base/desktop.yml
 - from-file: base/silverblue.yml
 - from-file: base/nvidia.yml
 - type: os-release
   properties:
-    PRETTY_NAME: BlueBuild OS for Nvidia - Silverblue (FROM Fedora Silverblue)
+    PRETTY_NAME: BlueBuild OS for Nvidia - Silverblue (FROM Fedora Remix GNOME)
 - from-file: base/post-build.yml
