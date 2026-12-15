@@ -132,6 +132,8 @@ modules:
         - pipewire-plugin-libcamera
         - powerstat
         - pulseaudio-utils
+        - python3-click
+        - python3-libdnf5
         - smartmontools
         - solaar-udev
         - speech-dispatcher-utils
@@ -139,6 +141,7 @@ modules:
         - symlinks
         - tcpdump
         - tmux
+        - toolbox
         - traceroute
         - usbmuxd
         - vim

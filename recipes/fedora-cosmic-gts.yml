@@ -11,6 +11,7 @@ alt-tags:
   - gts
 modules:
   - from-file: base/common.yml
+  - from-file: base/desktop.yml
   - type: os-release
     properties:
       PRETTY_NAME: BlueBuild OS - COSMIC (FROM Fedora Remix COSMIC)

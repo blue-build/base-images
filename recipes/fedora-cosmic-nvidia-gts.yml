@@ -11,6 +11,7 @@ alt-tags:
   - gts
 modules:
   - from-file: base/common.yml
+  - from-file: base/desktop.yml
   - from-file: base/nvidia.yml
   - type: os-release
     properties:
