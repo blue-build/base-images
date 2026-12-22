@@ -76,10 +76,10 @@ jobs:
           registry_token: ${{ github.token }}
           pr_event_number: ${{ github.event.number }}
           verify_install: true
-          use_unstable_cli: true
           skip_checkout: true
           chunkah: true
           max_layers: 64
+          cli_version: v0.9.43-rc.1
 
           # enabled by default, disable if your image is small and you want faster builds
           maximize_build_space: true
