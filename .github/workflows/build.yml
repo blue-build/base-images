@@ -68,7 +68,7 @@ jobs:
 
       # the build is fully handled by the reusable github action
       - name: Build Custom Image
-        uses: blue-build/github-action@141f3f31c0f717d697be0bde0ae1660400ffd8e7 # v1.14.2
+        uses: blue-build/github-action@430adf00e3ab6861b94d31757a10dc5a8c602349 # v1.14.3
         # uses: blue-build/github-action@main
         with:
           recipe: ${{ matrix.recipe }}
