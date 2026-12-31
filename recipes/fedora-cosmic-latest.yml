@@ -1,7 +1,7 @@
 ---
 # yaml-language-server: $schema=https://schema.blue-build.org/recipe-v1.json
 name: base-images/fedora-cosmic
-base-image: quay.io/fedora-ostree-desktops/cosmic-atomic
+base-image: quay.io/fedora-remix-atomic-desktops-preview/cosmic
 image-version: 45
 description: Reference implementation and base images for BlueBuild.
 platforms:
@@ -9,7 +9,8 @@ platforms:
   - linux/arm64
 modules:
   - from-file: base/common.yml
+  - from-file: base/desktop.yml
   - type: os-release
     properties:
-      PRETTY_NAME: BlueBuild OS - COSMIC (FROM Fedora cosmic-atomic)
+      PRETTY_NAME: BlueBuild OS - COSMIC (FROM Fedora Remix COSMIC)
   - from-file: base/post-build.yml

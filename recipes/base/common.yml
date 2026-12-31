@@ -100,6 +100,7 @@ modules:
         - alsa-firmware
         - apr
         - apr-util
+        - distribution-gpg-keys
         - distrobox
         - ffmpegthumbnailer
         - flatpak-spawn
@@ -130,12 +131,17 @@ modules:
         - pamu2fcfg
         - pipewire-plugin-libcamera
         - powerstat
+        - pulseaudio-utils
+        - python3-click
+        - python3-libdnf5
         - smartmontools
         - solaar-udev
+        - speech-dispatcher-utils
         - squashfs-tools
         - symlinks
         - tcpdump
         - tmux
+        - toolbox
         - traceroute
         - usbmuxd
         - vim

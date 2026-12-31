@@ -20,6 +20,8 @@ modules:
         - kf6-kimageformats
         - kio-admin
         - ksshaskpass
+        - plasma-browser-integration
+        - plasma-discover-kns
         - qt6-qtimageformats
       exclude:
         - ffmpegthumbnailer
